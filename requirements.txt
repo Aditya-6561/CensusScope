@@ -1,0 +1,5 @@
+streamlit==1.69.0
+plotly==6.9.0
+pandas==2.3.3
+numpy==2.3.5
+shapely==2.2.0
